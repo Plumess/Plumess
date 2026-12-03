@@ -9,7 +9,7 @@
   <img height="180em" src="./assets/top-langs.svg" />
 </p>
 
-<img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=Plumess&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph" />
+<img width="800" src="github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Plumess&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph" />
 
 ## 🌟 **My Skills**
 
