@@ -1,8 +1,8 @@
 
       <svg
         width="495"
-        height="140"
-        viewBox="0 0 495 140"
+        height="115"
+        viewBox="0 0 495 115"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -129,7 +129,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="358.9335"
+            width="385.76399999999995"
             height="8"
             fill="#858585"
           />
@@ -137,21 +137,11 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="358.9335"
+            x="385.76399999999995"
             y="0"
-            width="105.22949999999999"
+            width="79.23599999999999"
             height="8"
             fill="#083fa1"
-          />
-        
-          <rect
-            mask="url(#rect-mask)"
-            data-testid="lang-progress"
-            x="464.16299999999995"
-            y="0"
-            width="0.8370000000000001"
-            height="8"
-            fill="#e34c26"
           />
         
       
@@ -165,14 +155,7 @@
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#083fa1" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Markdown - 2 hrs 55 mins
-      </text>
-    </g>
-  
-    <g transform="translate(25, 50)">
-      <circle cx="5" cy="6" r="5" fill="#e34c26" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML - 1 min
+        Markdown - 2 hrs 2 mins
       </text>
     </g>
   
